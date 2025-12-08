@@ -1,0 +1,560 @@
+{
+  "Çanakkale": [
+    "Balikesir",
+    "Edirne",
+    "Tekirdag"
+  ],
+  "Çankiri": [
+    "Ankara",
+    "Bolu",
+    "Karabük",
+    "Kastamonu",
+    "Kinkkale",
+    "Çorum"
+  ],
+  "Çorum": [
+    "Amasya",
+    "Kastamonu",
+    "Kinkkale",
+    "Samsun",
+    "Sinop",
+    "Yozgat",
+    "Çankiri"
+  ],
+  "Adana": [
+    "Hatay",
+    "K. Maras",
+    "Kayseri",
+    "Mersin",
+    "Nigde",
+    "Osmaniye"
+  ],
+  "Adiyaman": [
+    "Diyarbakir",
+    "Gaziantep",
+    "K. Maras",
+    "Malatya",
+    "Sanliurfa"
+  ],
+  "Afyon": [
+    "Burdur",
+    "Denizli",
+    "Eskisehir",
+    "Isparta",
+    "Konya",
+    "Kütahya",
+    "Usak"
+  ],
+  "Agri": [
+    "Bitlis",
+    "Erzurum",
+    "Igdir",
+    "Kars",
+    "Mus",
+    "Van"
+  ],
+  "Aksaray": [
+    "Ankara",
+    "Kirsehir",
+    "Konya",
+    "Nevsehir",
+    "Nigde"
+  ],
+  "Amasya": [
+    "Samsun",
+    "Tokat",
+    "Yozgat",
+    "Çorum"
+  ],
+  "Ankara": [
+    "Aksaray",
+    "Bolu",
+    "Eskisehir",
+    "Kinkkale",
+    "Kirsehir",
+    "Konya",
+    "Çankiri"
+  ],
+  "Antalya": [
+    "Burdur",
+    "Isparta",
+    "Karaman",
+    "Konya",
+    "Mersin",
+    "Mugla"
+  ],
+  "Ardahan": [
+    "Artvin",
+    "Erzurum",
+    "Kars"
+  ],
+  "Artvin": [
+    "Ardahan",
+    "Erzurum",
+    "Rize"
+  ],
+  "Aydin": [
+    "Denizli",
+    "Izmir",
+    "Manisa",
+    "Mugla"
+  ],
+  "Balikesir": [
+    "Bursa",
+    "Izmir",
+    "Kütahya",
+    "Manisa",
+    "Çanakkale"
+  ],
+  "Bartin": [
+    "Karabük",
+    "Kastamonu",
+    "Zinguldak"
+  ],
+  "Batman": [
+    "Bitlis",
+    "Diyarbakir",
+    "Mardin",
+    "Mus",
+    "Siirt"
+  ],
+  "Bayburt": [
+    "Erzincan",
+    "Erzurum",
+    "Gümüshane",
+    "Rize",
+    "Trabzon"
+  ],
+  "Bilecik": [
+    "Bolu",
+    "Bursa",
+    "Eskisehir",
+    "Kütahya",
+    "Sakarya"
+  ],
+  "Bingöl": [
+    "Diyarbakir",
+    "Elazig",
+    "Erzincan",
+    "Erzurum",
+    "Mus",
+    "Tunceli"
+  ],
+  "Bitlis": [
+    "Agri",
+    "Batman",
+    "Mus",
+    "Siirt",
+    "Van"
+  ],
+  "Bolu": [
+    "Ankara",
+    "Bilecik",
+    "Düzce",
+    "Eskisehir",
+    "Karabük",
+    "Sakarya",
+    "Zinguldak",
+    "Çankiri"
+  ],
+  "Burdur": [
+    "Afyon",
+    "Antalya",
+    "Denizli",
+    "Isparta",
+    "Mugla"
+  ],
+  "Bursa": [
+    "Balikesir",
+    "Bilecik",
+    "Kocaeli",
+    "Kütahya",
+    "Sakarya",
+    "Yalova"
+  ],
+  "Düzce": [
+    "Bolu",
+    "Sakarya",
+    "Zinguldak"
+  ],
+  "Denizli": [
+    "Afyon",
+    "Aydin",
+    "Burdur",
+    "Manisa",
+    "Mugla",
+    "Usak"
+  ],
+  "Diyarbakir": [
+    "Adiyaman",
+    "Batman",
+    "Bingöl",
+    "Elazig",
+    "Malatya",
+    "Mardin",
+    "Mus",
+    "Sanliurfa"
+  ],
+  "Edirne": [
+    "Kirklareli",
+    "Tekirdag",
+    "Çanakkale"
+  ],
+  "Elazig": [
+    "Bingöl",
+    "Diyarbakir",
+    "Erzincan",
+    "Malatya",
+    "Tunceli"
+  ],
+  "Erzincan": [
+    "Bayburt",
+    "Bingöl",
+    "Elazig",
+    "Erzurum",
+    "Giresun",
+    "Gümüshane",
+    "Malatya",
+    "Sivas",
+    "Tunceli"
+  ],
+  "Erzurum": [
+    "Agri",
+    "Ardahan",
+    "Artvin",
+    "Bayburt",
+    "Bingöl",
+    "Erzincan",
+    "Kars",
+    "Mus",
+    "Rize"
+  ],
+  "Eskisehir": [
+    "Afyon",
+    "Ankara",
+    "Bilecik",
+    "Bolu",
+    "Konya",
+    "Kütahya"
+  ],
+  "Gümüshane": [
+    "Bayburt",
+    "Erzincan",
+    "Giresun",
+    "Trabzon"
+  ],
+  "Gaziantep": [
+    "Adiyaman",
+    "Hatay",
+    "K. Maras",
+    "Kilis",
+    "Osmaniye",
+    "Sanliurfa"
+  ],
+  "Giresun": [
+    "Erzincan",
+    "Gümüshane",
+    "Ordu",
+    "Sivas",
+    "Trabzon"
+  ],
+  "Hakkari": [
+    "Sirnak",
+    "Van"
+  ],
+  "Hatay": [
+    "Adana",
+    "Gaziantep",
+    "Osmaniye"
+  ],
+  "Igdir": [
+    "Agri",
+    "Kars"
+  ],
+  "Isparta": [
+    "Afyon",
+    "Antalya",
+    "Burdur",
+    "Konya"
+  ],
+  "Istanbul": [
+    "Kocaeli",
+    "Tekirdag"
+  ],
+  "Izmir": [
+    "Aydin",
+    "Balikesir",
+    "Manisa"
+  ],
+  "K. Maras": [
+    "Adana",
+    "Adiyaman",
+    "Gaziantep",
+    "Kayseri",
+    "Malatya",
+    "Osmaniye",
+    "Sivas"
+  ],
+  "Kütahya": [
+    "Afyon",
+    "Balikesir",
+    "Bilecik",
+    "Bursa",
+    "Eskisehir",
+    "Manisa",
+    "Usak"
+  ],
+  "Karabük": [
+    "Bartin",
+    "Bolu",
+    "Kastamonu",
+    "Zinguldak",
+    "Çankiri"
+  ],
+  "Karaman": [
+    "Antalya",
+    "Konya",
+    "Mersin"
+  ],
+  "Kars": [
+    "Agri",
+    "Ardahan",
+    "Erzurum",
+    "Igdir"
+  ],
+  "Kastamonu": [
+    "Bartin",
+    "Karabük",
+    "Sinop",
+    "Çankiri",
+    "Çorum"
+  ],
+  "Kayseri": [
+    "Adana",
+    "K. Maras",
+    "Nevsehir",
+    "Nigde",
+    "Sivas",
+    "Yozgat"
+  ],
+  "Kilis": [
+    "Gaziantep"
+  ],
+  "Kinkkale": [
+    "Ankara",
+    "Kirsehir",
+    "Yozgat",
+    "Çankiri",
+    "Çorum"
+  ],
+  "Kirklareli": [
+    "Edirne",
+    "Tekirdag"
+  ],
+  "Kirsehir": [
+    "Aksaray",
+    "Ankara",
+    "Kinkkale",
+    "Nevsehir",
+    "Yozgat"
+  ],
+  "Kocaeli": [
+    "Bursa",
+    "Istanbul",
+    "Sakarya",
+    "Yalova"
+  ],
+  "Konya": [
+    "Afyon",
+    "Aksaray",
+    "Ankara",
+    "Antalya",
+    "Eskisehir",
+    "Isparta",
+    "Karaman",
+    "Mersin",
+    "Nigde"
+  ],
+  "Malatya": [
+    "Adiyaman",
+    "Diyarbakir",
+    "Elazig",
+    "Erzincan",
+    "K. Maras",
+    "Sivas"
+  ],
+  "Manisa": [
+    "Aydin",
+    "Balikesir",
+    "Denizli",
+    "Izmir",
+    "Kütahya",
+    "Usak"
+  ],
+  "Mardin": [
+    "Batman",
+    "Diyarbakir",
+    "Sanliurfa",
+    "Siirt",
+    "Sirnak"
+  ],
+  "Mersin": [
+    "Adana",
+    "Antalya",
+    "Karaman",
+    "Konya",
+    "Nigde"
+  ],
+  "Mugla": [
+    "Antalya",
+    "Aydin",
+    "Burdur",
+    "Denizli"
+  ],
+  "Mus": [
+    "Agri",
+    "Batman",
+    "Bingöl",
+    "Bitlis",
+    "Diyarbakir",
+    "Erzurum"
+  ],
+  "Nevsehir": [
+    "Aksaray",
+    "Kayseri",
+    "Kirsehir",
+    "Nigde",
+    "Yozgat"
+  ],
+  "Nigde": [
+    "Adana",
+    "Aksaray",
+    "Kayseri",
+    "Konya",
+    "Mersin",
+    "Nevsehir"
+  ],
+  "Ordu": [
+    "Giresun",
+    "Samsun",
+    "Sivas",
+    "Tokat"
+  ],
+  "Osmaniye": [
+    "Adana",
+    "Gaziantep",
+    "Hatay",
+    "K. Maras"
+  ],
+  "Rize": [
+    "Artvin",
+    "Bayburt",
+    "Erzurum",
+    "Trabzon"
+  ],
+  "Sakarya": [
+    "Bilecik",
+    "Bolu",
+    "Bursa",
+    "Düzce",
+    "Kocaeli"
+  ],
+  "Samsun": [
+    "Amasya",
+    "Ordu",
+    "Sinop",
+    "Tokat",
+    "Çorum"
+  ],
+  "Sanliurfa": [
+    "Adiyaman",
+    "Diyarbakir",
+    "Gaziantep",
+    "Mardin"
+  ],
+  "Siirt": [
+    "Batman",
+    "Bitlis",
+    "Mardin",
+    "Sirnak",
+    "Van"
+  ],
+  "Sinop": [
+    "Kastamonu",
+    "Samsun",
+    "Çorum"
+  ],
+  "Sirnak": [
+    "Hakkari",
+    "Mardin",
+    "Siirt",
+    "Van"
+  ],
+  "Sivas": [
+    "Erzincan",
+    "Giresun",
+    "K. Maras",
+    "Kayseri",
+    "Malatya",
+    "Ordu",
+    "Tokat",
+    "Yozgat"
+  ],
+  "Tekirdag": [
+    "Edirne",
+    "Istanbul",
+    "Kirklareli",
+    "Çanakkale"
+  ],
+  "Tokat": [
+    "Amasya",
+    "Ordu",
+    "Samsun",
+    "Sivas",
+    "Yozgat"
+  ],
+  "Trabzon": [
+    "Bayburt",
+    "Giresun",
+    "Gümüshane",
+    "Rize"
+  ],
+  "Tunceli": [
+    "Bingöl",
+    "Elazig",
+    "Erzincan"
+  ],
+  "Usak": [
+    "Afyon",
+    "Denizli",
+    "Kütahya",
+    "Manisa"
+  ],
+  "Van": [
+    "Agri",
+    "Bitlis",
+    "Hakkari",
+    "Siirt",
+    "Sirnak"
+  ],
+  "Yalova": [
+    "Bursa",
+    "Kocaeli"
+  ],
+  "Yozgat": [
+    "Amasya",
+    "Kayseri",
+    "Kinkkale",
+    "Kirsehir",
+    "Nevsehir",
+    "Sivas",
+    "Tokat",
+    "Çorum"
+  ],
+  "Zinguldak": [
+    "Bartin",
+    "Bolu",
+    "Düzce",
+    "Karabük"
+  ]
+}
